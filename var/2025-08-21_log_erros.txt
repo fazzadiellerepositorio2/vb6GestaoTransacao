@@ -1,0 +1,9 @@
+2025-08-21 08:16:12 | Form: modData | Erro: 1001 | Msg: Erro de teste no VB6
+2025-08-21 08:19:42 | Form: modData | Erro: 1001 | Msg: Erro de teste no VB6
+2025-08-21 09:21:39 | Form: fRelTransacoes | Erro: 438 | Msg: Object doesn't support this property or method
+2025-08-21 09:24:28 | Form: fRelTransacoes | Erro: 0 | Msg: 
+2025-08-21 09:25:37 | Form: fRelTransacoes | Erro: 0 | Msg: 
+2025-08-21 09:27:57 | Form: fCadTransacao | Erro: -2147217913 | Msg: A conversão de um tipo de dados varchar em um tipo de dados datetime resultou em um valor fora do intervalo.
+2025-08-21 09:40:37 | Form: fRelTransacoes | Erro: 0 | Msg: 
+2025-08-21 09:48:12 | Form: fRelTransacoes | Erro: 0 | Msg: 
+2025-08-21 09:51:12 | Form: fRelTransacoes | Erro: 0 | Msg: 

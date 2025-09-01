@@ -1,0 +1,2 @@
+2025-08-22 05:52:07 | Form: fRelTransacoes | Erro: 0 | Msg: 
+2025-08-22 08:37:54 | Form: fRelTransacoes | Erro: 0 | Msg: 
